@@ -6,6 +6,8 @@ DevCheck is a local **Model Context Protocol (MCP)** server powered by Entire Gr
 
 By turning raw structural graph evidence into an actionable, hedged, and verified workflow, DevCheck bridges the gap between static analysis and agentic coding.
 
+
+> **Get cautious impact analysis, not guesswork:** DevCheck returns graph-backed findings with confirmed versus heuristic evidence and fallback steps for unresolved dependencies.
 ---
 
 ## 🚀 The Problem
